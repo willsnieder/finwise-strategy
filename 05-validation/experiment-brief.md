@@ -4,27 +4,32 @@
 
 ## Method
 
-_The test design (A/B, Multi-Armed Bandit, Holdout, Geo or Switchback) and why it fits your hypothesis._
+**Method:** A/B Test
+
+**Why:** This fits the hypothesis because we are going to introduce a single feature to drive earlier interaction with models to see if it will raise the modeling % and then the trial-to-paid conversion increases afterward. A simple A/B test can give clear results, and given that we are already not seeing the high conversion, we need to actually prove out an approach.
 
 _____
 
 ## Hypothesis + primary metric
 
-_If we change X for Y users, we expect to see Z._
+If we Add a step to get the user into a model during onboarding, and to set up regular notifications. for Every other random sign-up to hit across a random sampling., we expect to see I would expect modelling percentage to increase..
 
-_Your primary metric and your success threshold._
+**Primary metric:** Modeling %
+
+**Success threshold:** 20% increase in modelling %
 
 _____
 
 ## Guardrail + read date
 
-- **Guardrail:** _the metric that must not get worse, and by how much._
-- **Read date:** _when you'll read the results, set before you start._
+- **Guardrail:** Sessions per user cannot decrease.
+- **Read date:** 1 month after launch.
 
 _____
 
 ## Next moves
 
-_Your next move if it clears your threshold, and if it doesn't._
+- **If it clears your threshold:** Introduce this flow for all users.
+- **If it doesn't:** Analyze whether users actually filled out the notification setup step or skipped it, and for those that didn't, did they actually follow the notifications.
 
 _____
